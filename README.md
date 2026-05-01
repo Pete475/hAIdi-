@@ -31,3 +31,4 @@ The main page acts as a unified workspace for reflection and data visualization:
 1. **Install Dependencies:** `npm install`
 2. **Launch:** `npm run dev` (server runs on port 3000, vite on 5173)
 3. **Bypass Login:** Use username `user` and password `password` for testing.
+4. **Contact me** to request a `Guest Pass` if you'd like to demo the live OpenAI features.

@@ -1,6 +1,7 @@
 import express, { Request, Response } from 'express'; 
 import OpenAI from 'openai' 
 import dotenv from 'dotenv'; 
+import { verifyToken } from '../controllers/authMiddleware';
 
 dotenv.config(); 
 const router = express.Router(); 
@@ -15,7 +16,7 @@ const openai = new OpenAI({
     apiKey: process.env.OPENAI_API_KEY
 }); 
 
-router.post('/', async (req: SummarizeRequest, res: Response) => {
+router.post('/', verifyToken, async (req: SummarizeRequest, res: Response) => {
   const { content } = req.body;
   console.log('Received content:', content);
 
