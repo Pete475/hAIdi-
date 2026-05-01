@@ -29,6 +29,5 @@ The main page acts as a unified workspace for reflection and data visualization:
 ## Quick Start
 
 1. **Install Dependencies:** `npm install`
-2. **Launch Backend:** `npm run server` (runs on port 3000)
-3. **Launch Frontend:** `npm run dev`
-4. **Bypass Login:** Use username `user` and password `password` for testing.
+2. **Launch:** `npm run dev` (server runs on port 3000, vite on 5173)
+3. **Bypass Login:** Use username `user` and password `password` for testing.

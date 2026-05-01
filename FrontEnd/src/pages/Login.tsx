@@ -61,9 +61,9 @@ function Login() {
             Your Human AI Digital Insight
           </h4>
           <p className='mt-2 text-xs text-[#4a7c7a] font-medium'>
-            Hint: Use 'user' and 'password' to test
+            Hint: Use 'user' and 'password' to test/play
             <br />
-            db no longer connected
+            user db no longer connected
           </p>
         </div>
 

@@ -1,1 +1,16 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+/* If you have custom colors (like your 'surf-blue'), you can define them here in v4 style: */
+@theme {
+  --color-surf-blue: #00a8cc;
+  --color-sand: #f4f1ea;
+  --color-coral: #ff7f50;
+}
+
+/* Optional: Keep a few resets if you like, but Tailwind handles most of this */
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* Add your base background color here if you want it everywhere */
+  @apply bg-sand text-slate-900;
+}
